@@ -9,7 +9,8 @@ project:
 
 website:
   title: "Ramon Melser, PhD"
-
+  site-url: "https://ramonmelser.com"
+  
   navbar:
     right:
       - href: index.qmd
