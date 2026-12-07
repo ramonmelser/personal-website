@@ -1,0 +1,55 @@
+---
+title: "Earth Observation for Biodiversity Monitoring"
+description: "Integrating field-based biodiversity observations with Earth observation to enable scalable and coordinated biodiversity monitoring across Canada."
+image: Figure2.jpg
+date: 2026-11-26
+page-layout: article
+toc: false
+---
+
+## Project overview
+
+Understanding how biodiversity is changing in response to climate change, land use, and environmental disturbances requires observations that capture ecological variability across spatial, temporal, and taxonomic scales. Whilst field-based monitoring provides detailed information on species composition, abundance, and ecological processes, the spatial coverage of these observations remains limited. This is particularly relevant in Canada, where the geographic extent, ecological diversity, and limited accessibility of many environments present considerable challenges for establishing representative biodiversity monitoring networks.
+
+Earth observation (EO) provides opportunities to address some of these limitations by characterizing ecosystem structure, composition, and function across large geographic extents. However, many dimensions of biodiversity cannot be directly observed through remote sensing. Establishing meaningful relationships between remotely sensed ecosystem characteristics and field observations of biodiversity is therefore central to extending biodiversity assessments across space and time.
+
+As part of the broader efforts towards developing a Canadian Biodiversity Observation Network (CAN-BON), our research examines how field observations and EO can be integrated to support coordinated biodiversity monitoring at the national scale. We consider the complementary strengths and limitations of different observation technologies, alongside the scientific, technological, and institutional requirements for their integration. A central theme of this research is understanding how existing and emerging observation capabilities can collectively contribute to a more spatially representative understanding of biodiversity across Canada.
+
+![](Figure2.jpg)
+
+## Integrating field observations and Earth observation
+
+Field-based biodiversity monitoring encompasses a diverse range of observation approaches, including ecological field plots, camera traps, acoustic sensors, environmental DNA (eDNA), and citizen science observations. Each of these approaches provides information on different dimensions of biodiversity, ranging from vegetation composition and structure to species occurrence, abundance, and community dynamics. Whilst these observations provide detailed ecological information, their spatial and temporal coverage varies considerably among observation methods, taxonomic groups, and geographic regions.
+
+Satellite, airborne, and drone-based remote sensing provides complementary information on the environmental characteristics of the landscapes in which these observations are collected. Optical, radar, and LiDAR observations can be used to characterize vegetation composition, habitat structure, ecosystem productivity, disturbance history, and seasonal dynamics. These characteristics can provide important ecological context for interpreting field observations and investigating the environmental factors associated with spatial and temporal patterns in biodiversity.
+
+The integration of these observations presents opportunities to extend biodiversity assessments beyond individual sampling locations and into regions that are rarely surveyed. Remotely sensed information can also inform the design of field sampling networks by identifying underrepresented environmental conditions and areas undergoing rapid ecological change. This creates opportunities for a reciprocal relationship between field observations and EO, whereby field data inform the development and evaluation of remotely sensed biodiversity indicators, and EO informs the spatial allocation of future field observations.
+
+## Challenges and opportunities
+
+Scaling biodiversity observations using EO remains challenging due to the complexity of ecological relationships and the disparate spatial and temporal scales at which different observation technologies operate. Relationships between remotely sensed ecosystem characteristics and biodiversity may vary among taxonomic groups, geographic regions, and environmental conditions. Consequently, relationships established using observations from individual study areas may not be directly transferable across Canada's diverse ecosystems.
+
+Beyond these scientific challenges, the integration of field observations and EO at the national scale introduces considerable technical and institutional requirements. Differences in data collection protocols, data formats, accessibility, and governance can limit the interoperability of existing observation networks. The increasing volume and complexity of EO data also necessitate computational infrastructure capable of supporting consistent and reproducible analyses across large geographic extents.
+
+## A call to action
+
+In our perspectives paper, we outline five priorities for advancing scalable biodiversity monitoring:
+
+-   **Co-designed sampling networks:** Coordinate field sampling and EO acquisitions to improve the spatial and temporal compatibility of observations.
+-   **Standardized modelling pipelines:** Develop consistent and reproducible approaches for integrating biodiversity observations with remotely sensed information.
+-   **Integrated multi-sensor architectures:** Capitalize on the complementary observational capabilities of field, airborne and satellite sensors.
+-   **National computational capacity:** Establish the infrastructure required to process, integrate and distribute biodiversity information at scale.
+-   **Strengthened governance:** Support coordinated monitoring through collaborative institutions, accessible data and appropriate data governance frameworks.
+
+Collectively, these priorities emphasize that the development of a national biodiversity observation network extends beyond the selection of individual monitoring technologies. It requires coordination in how observations are collected, processed, integrated, and made available to researchers and decision-makers. Our research serves as a call to action towards establishing these collective capabilities and advancing the use of integrated biodiversity observations to inform ecological research, conservation, and environmental policy across Canada.
+
+
+## Related publications {#related-publications-heading}
+
+::: {#related-publications data-dois="10.1016/j.rse.2026.115799"}
+Loading related publications...
+:::
+
+------------------------------------------------------------------------
+
+[← Back to Projects & Research](../../../research.qmd)

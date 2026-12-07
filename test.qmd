@@ -1,0 +1,19 @@
+---
+title: "TOC Test"
+page-layout: article
+toc: true
+toc-depth: 3
+toc-location: right
+---
+
+## Education
+
+Sample text.
+
+## Publications
+
+Sample text.
+
+## Work Experience
+
+Sample text.

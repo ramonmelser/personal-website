@@ -1,0 +1,22 @@
+---
+title: "Projects & Research"
+page-layout: full
+toc: false
+
+listing:
+  - id: phd-projects
+    contents: "projects/phd/*/index.qmd"
+    type: grid
+    grid-columns: 3
+    fields: [image, title, description]
+    sort: "date asc"
+    sort-ui: false
+    filter-ui: false
+---
+
+To provide an overview of the scope and direction of my research, I have grouped my work into a series of thematic research areas. While these areas are often interconnected, each provides a distinct perspective on my broader research interests. The cards below provide an introduction to each topic, including a brief research summary, accompanying figure, and a list of my related publications.
+
+---
+
+::: {#phd-projects}
+:::

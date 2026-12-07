@@ -1,0 +1,52 @@
+---
+title: "CAN-TG: Modelling Forest Productivity"
+description: "Development of a multi-source remote sensing model to estimate gross primary productivity at 30m spatial resolution across Canadian forest ecosystems."
+image: Figure_3.png
+date: 2025-01-01
+page-layout: article
+toc: false
+---
+
+## Project overview
+
+Characterizing the spatial and temporal dynamics of forest productivity is central to understanding terrestrial carbon cycling and how forest ecosystems respond to environmental change. Gross primary productivity (GPP), which describes the amount of carbon assimilated by vegetation through photosynthesis, is a fundamental measure of ecosystem functioning. Satellite remote sensing provides a means of estimating GPP across large geographic extents, including northern forest ecosystems where field observations remain relatively sparse. However, existing satellite-derived estimates of GPP are predominantly produced at spatial resolutions of several hundred meters or coarser. At these resolutions, individual pixels can encompass considerable variability in vegetation composition, forest structure, disturbance history, and environmental conditions. This is particularly relevant across Canada's boreal forests, where natural disturbances and landscape heterogeneity give rise to complex spatial patterns in vegetation productivity. Improving the spatial resolution of GPP estimates therefore provides an opportunity to better understand how carbon uptake varies within forest landscapes and how these patterns relate to local ecological characteristics.
+
+As part of my doctoral research, I developed CAN-TG, a model that integrates multi-source satellite observations to estimate GPP at a 30 m spatial resolution. The model incorporates observations of vegetation greenness, land surface temperature, soil moisture, and landscape freeze/thaw dynamics to characterize the environmental controls on vegetation productivity. A central motivation behind the development of CAN-TG was to bridge the gap between our understanding of carbon dynamics at the ecosystem scale and our ability to characterize these dynamics across heterogeneous forest landscapes.
+
+## Methodological approach
+The CAN-TG modelling framework builds upon the temperature and greenness (TG) model (Sims et al., 2008) by incorporating additional environmental variables that are particularly relevant to vegetation productivity in northern ecosystems. The framework integrates observations from optical, thermal, and passive microwave satellite sensors to characterize complementary aspects of vegetation functioning and its surrounding environmental conditions. In particular: vegetation greenness is characterized using the Enhanced Vegetation Index (EVI) derived from the Harmonized Landsat and Sentinel-2 (HLS) collection. Observations of land surface temperature (LST), soil moisture, and landscape freeze/thaw state are incorporated to represent thermal, hydrological, and seasonal constraints on photosynthetic activity. To improve the representation of local variability in soil moisture, we also incorporate topographic information describing the potential accumulation and distribution of water across the landscape.
+
+A central methodological challenge in developing CAN-TG was the integration of satellite observations acquired at substantially different spatial resolutions. Through a combination of spatial disaggregation, temporal harmonization, and spatial filtering, we established a framework for relating fine resolution satellite observations to available reference estimates of GPP. Random forest regression was used to characterize the relationships between model inputs and reference GPP, allowing for nonlinear interactions between the environmental drivers of vegetation productivity across different boreal land cover types. The resulting framework enables the estimation of GPP at a 30 m spatial resolution and 10-day temporal interval. Model estimates are evaluated through comparisons with independent sources of productivity information, including existing GPP products and satellite observations of solar-induced chlorophyll fluorescence (SIF). This approach allows us to assess the ability of CAN-TG to reproduce established spatial and temporal patterns in vegetation productivity while investigating additional variability at finer spatial scales.
+
+![CAN-TG Framework Diagram.](Figure_1.jpeg){width="100%"}
+
+## Model characteristics
+
+-   **Spatial resolution:** 30 m
+-   **Temporal resolution:** 10 days
+-   **Model output:** Gross primary productivity (GPP)
+-   **Predictor variables:** Vegetation greenness, land surface temperature, soil moisture and freeze–thaw state
+-   **Geographic focus:** Canadian forest ecosystems
+
+
+## Key Outcomes
+
+A central outcome of this research was the demonstration that satellite observations of vegetation greenness and environmental conditions can be integrated to produce spatially detailed estimates of GPP across Canadian boreal environments. By leveraging the spatial detail available through Landsat and Sentinel-2 observations, CAN-TG provides estimates of vegetation productivity at spatial resolutions substantially finer than those of conventional satellite-derived GPP products.
+
+My application of CAN-TG across the Canadian boreal-tundra transition zone demonstrated strong agreement between aggregated 30 m GPP estimates and independent productivity datasets: comparisons with GPP estimates from Fluxcom-X and satellite-derived SIF yielded coefficients of determination (R²) of approximately 0.91 and 0.88, respectively. These comparisons established confidence in the ability of CAN-TG to reproduce broader spatial and temporal patterns in vegetation productivity, although direct validation at 30 m remains challenging given the limited availability of field observations.
+
+The spatial detail afforded by CAN-TG also enabled us to investigate relationships between vegetation structure and productivity along the Canadian treeline. By combining estimates of GPP with LiDAR-informed estimates of vegetation height, we characterized regional differences in productivity gradients extending above and below the current treeline. Our results highlighted considerable geographic variability in these relationships, providing insight into how changes in vegetation structure and the northward expansion of forest cover may influence carbon uptake across northern ecosystems.
+
+Beyond its application along the Canadian treeline, the development of CAN-TG establishes a modelling framework for investigating forest productivity in relation to landscape characteristics and environmental disturbances. I am particularly interested in extending these applications towards characterizing the impacts of wildfire on terrestrial carbon uptake, monitoring post-disturbance recovery, and understanding how forest productivity responds to changing climatic conditions.
+
+![CAN-TG estimates of Gross Primary Productivity (GPP) along the Canadian forest-tundra transition zone (the "treeline").](Figure_3.png){width="100%"}
+
+
+## Related publications {#related-publications-heading}
+
+::: {#related-publications data-dois="10.1080/07038992.2023.2256895, 10.1016/j.ecoinf.2025.103108, 10.1007/s10661-026-15881-2"}
+Loading related publications...
+:::
+------------------------------------------------------------------------
+
+[← Back to Projects & Research](../../../research.qmd)

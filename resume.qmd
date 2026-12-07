@@ -1,0 +1,291 @@
+---
+title: "Academic Resume"
+page-layout: article
+body-classes: academic-resume
+toc: true
+toc-title: "Contents"
+toc-depth: 2
+toc-location: left
+---
+
+
+## Education
+
+::: {.cv-entry}
+**Ph.D.** [2025]{.cv-date}
+
+Faculty of Forestry  
+Department of Forest Resources Management  
+University of British Columbia
+:::
+
+::: {.cv-entry}
+**M.G.E.M.** [2021]{.cv-date}
+
+Faculty of Forestry  
+Department of Forest Resources Management  
+University of British Columbia
+:::
+
+::: {.cv-entry}
+**B.A.** [2019]{.cv-date}
+
+Faculty of Arts  
+Geography Department  
+University of British Columbia
+:::
+
+## Publications & Projects
+
+### Peer-reviewed publications
+
+::: {#publication-list}
+Loading publications...
+:::
+
+### Ph.D. Dissertation
+
+**Melser, R.** (2025). Enhanced assessment of boreal vegetation productivity using integrated satellite-derived datasets and analysis approaches (Doctoral dissertation, University of British Columbia).
+
+[https://doi.org/10.14288/1.0449780](https://doi.org/10.14288/1.0449780)
+
+### Reports
+
+**Melser, R.** (2021). M.G.E.M. Capstone Project. Predictive Ecosystem Mapping of the Chinchaga Watershed Management Basin, North Eastern British Columbia.
+
+[https://doi.org/10.5683/SP2/UJNWDF](https://doi.org/10.5683/SP2/UJNWDF)
+
+## Conferences & Talks
+
+### Presentations
+
+::: {.cv-entry}
+**Melser, R.**, Coops, N. C., Travers-Smith, H., Wulder, M. A., Derksen, C., & Knox, S. H. (2026). Toward fine-scale monitoring of boreal carbon dynamics: a remote sensing framework for the integration of vegetation productivity, land cover, disturbance, and forest structure information.
+
+*Oral presentation, IBFRA Conference 2026, Quebec City, Canada.*
+:::
+
+::: {.cv-entry}
+**Melser, R.**, Coops, N. C., Wulder, M. A., & Derksen, C. (2024). Constraining estimates of Boreal vegetation productivity in multi-source remote sensing-based models.
+
+*Oral presentation, ForestSAT Conference 2024, Rotorua, New Zealand.*
+:::
+
+::: {.cv-entry}
+**Melser, R.**, Coops, N. C., Wulder, M. A., & Derksen, C. (2023). Remote Sensing of Freeze/Thaw Transitions for the Improvement of Remote Sensing-Based GPP Estimates in Boreal Environments.
+
+*Invited presentation, Canadian Space Agency’s SMAP Science Meeting 2023, Montreal, Canada.*
+:::
+
+::: {.cv-entry}
+**Melser, R.**, Coops, N. C., Wulder, M. A., & Derksen, C. (2022). Remote Sensing Based Modelling of Vegetation Productivity in the Canadian Boreal: Issues & Opportunities.
+
+*Oral presentation, European Space Agency’s Living Planet Symposium 2022, Bonn, Germany.*
+:::
+
+### Posters
+
+::: {.cv-entry}
+Howard, R., **Melser, R.**, Nesic, Z., Moore, P., Skeeter, J., Sonnentag, O., Garneau, M., Davidson, S., Schlaipfer, M., Coops, N., & Knox, S. (2026). CanFlux: Canada’s Network for Ecosystem-Climate Interactions.
+
+*2026 PERG and Can-Peat Peatland Science Symposium, Quebec City, QC.*
+:::
+
+::: {.cv-entry}
+Howard, R., Nesic, Z., Moore, P., Skeeter, J., **Melser, R.**, Coops, N., & Knox, S. H. (2026). A Data Pipeline to Standardize Eddy Covariance Flux Data across Canada.
+
+*2026 CMOS and IAH-CNC Joint Congress, Halifax, NS.*
+:::
+
+## Work Experience
+
+::: {.cv-entry}
+**Postdoctoral Research Fellow** [2025–2027]{.cv-date}
+
+Integrated Remote Sensing Studio  
+Faculty of Forestry, University of British Columbia
+
+[Full-time, Contract]{.cv-detail}
+:::
+
+::: {.cv-entry}
+**TA Training Program Coordinator** [2023–2025]{.cv-date}
+
+Teaching & Learning Support, Dean’s Office  
+Faculty of Forestry, University of British Columbia
+
+[Part-time, Contract]{.cv-detail}
+:::
+
+::: {.cv-entry}
+**Junior GIS Consultant** [Mar–Sep 2021]{.cv-date}
+
+Atticus Environmental Services Ltd.
+
+[Part-time, Contract]{.cv-detail}
+:::
+
+::: {.cv-entry}
+**Research Scientist** [May–Dec 2021]{.cv-date}
+
+Integrated Remote Sensing Studio  
+Faculty of Forestry, University of British Columbia
+
+[Full-time, Contract]{.cv-detail}
+:::
+
+## Teaching Positions
+
+::: {.cv-entry}
+**Postdoctoral Teaching Fellow – Instructor** [Winter Term 2, 2027]{.cv-date}
+
+FRST 231 – Introduction to Biometrics
+
+Zhejiang A&F University & University of British Columbia
+
+[1 term (condensed) · 3 credits]{.cv-detail}
+:::
+
+::: {.cv-entry}
+**Postdoctoral Teaching Fellow – Instructor** [Winter Term 2, 2027]{.cv-date}
+
+FRST 241 – Introduction to Geomatics for Natural Resource Management
+
+Nanjing Forestry University & University of British Columbia
+
+[1 term (condensed) · 3 credits]{.cv-detail}
+:::
+
+::: {.cv-entry}
+**Postdoctoral Teaching Fellow – Instructor** [Winter Term 2, 2027]{.cv-date}
+
+NRES 341 – Intermediate Geomatics for Environmental Resource Management
+
+University of British Columbia, Faculty of Forestry & Environmental Stewardship
+
+[1 term · 3 credits · 103 students]{.cv-detail}
+:::
+
+## Teaching Assistant Positions
+
+*University of British Columbia, Faculty of Forestry*
+
+::: {.cv-entry}
+**Senior Teaching Assistant** [Winter 2022–2025]{.cv-date}
+
+FCOR 599 – Project Proposal Development and Proof of Concept
+
+[2 terms per year · 6 credits · 29–39 students]{.cv-detail}
+:::
+
+::: {.cv-entry}
+**Graduate Teaching Assistant** [Summer 2023]{.cv-date}
+
+CONS 340 – Introduction to Geographic Information Systems for Forestry and Conservation
+
+[1 term · 3 credits · 90 students]{.cv-detail}
+:::
+
+::: {.cv-entry}
+**Graduate Teaching Assistant** [Winter 2022]{.cv-date}
+
+FOPE 501 – Geomatics in Forestry: Data Collection and Management
+
+[1 term · 3 credits · 3 students]{.cv-detail}
+:::
+
+::: {.cv-entry}
+**Graduate Teaching Assistant** [Summer 2022]{.cv-date}
+
+CONS 340 – Introduction to Geographic Information Systems for Forestry and Conservation
+
+[1 term · 3 credits · 90 students]{.cv-detail}
+:::
+
+::: {.cv-entry}
+**Graduate Teaching Assistant** [Winter 2022]{.cv-date}
+
+FCOR 502 – Entrepreneurship
+
+[1 term · 1.5 credits · 39 students]{.cv-detail}
+:::
+
+::: {.cv-entry}
+**Graduate Teaching Assistant** [Winter 2021 & 2022]{.cv-date}
+
+APPP 501 – Project Management and Leadership
+
+[1 term per year · 1.5 credits · 32 & 54 students]{.cv-detail}
+:::
+
+::: {.cv-entry}
+**Graduate Teaching Assistant** [Winter 2021]{.cv-date}
+
+FCOR 501 – Project Management
+
+[1 term · 1.5 credits · 39 students]{.cv-detail}
+:::
+
+## Awards & Honors
+
+::: {.cv-entry}
+**President’s Academic Excellence Initiative PhD Awards** [2021–2025]{.cv-date}
+
+University of British Columbia
+
+[CAD $4,290 (cumulative)]{.cv-detail}
+:::
+
+::: {.cv-entry}
+**Binkley Family Graduate Scholarship** [Winter 2020]{.cv-date}
+
+University of British Columbia
+
+[CAD $5,100]{.cv-detail}
+:::
+
+## Institutional Service & Volunteering
+
+::: {.cv-entry}
+**FES ‘Food for Thought’ Organizing Committee Member** [2026–2027]{.cv-date}
+
+Faculty of Forestry and Environmental Stewardship, Student Services / Dean’s Office.
+
+Organizing committee member of the FES initiative to combat food insecurity among post-secondary students.
+:::
+
+::: {.cv-entry}
+**Co-Founder & Chapter Representative** [2025–Present]{.cv-date}
+
+Society for Conservation GIS (SCGIS), Vancouver Chapter.
+
+[scgisvancouver.org](https://scgisvancouver.org/)
+:::
+
+::: {.cv-entry}
+**Alumni Guest & Program Support** [2021–2024]{.cv-date}
+
+University of British Columbia, M.G.E.M. Program.
+
+Program retreat support and M.G.E.M. information session panelist.
+:::
+
+## Professional Skills
+
+::: {.cv-skills}
+
+- Remote Sensing
+- R & Python
+- QGIS
+- ESRI Software (GIS)
+- SQL
+- Cartography
+- Field Campaigns
+- Wilderness First Aid
+- GitHub
+- Machine Learning Algorithms
+- Spatial Statistics
+- Teaching
+
+:::
+

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "W7240038565",
+    "title": "From sensors to systems: Perspectives and opportunities for earth observation to enable scalable biodiversity monitoring",
+    "authors": ["Nicholas C. Coops", "Ramon Melser", "Evan R. Muise"],
+    "date": "2026-11-26",
+    "year": 2026,
+    "journal": "Remote Sensing of Environment",
+    "volume": "349",
+    "issue": null,
+    "first_page": "115799",
+    "last_page": "115799",
+    "doi": "https://doi.org/10.1016/j.rse.2026.115799"
+  },
+  {
+    "id": "W7212036444",
+    "title": "Monitoring fine-scale gross primary productivity along the Canadian treeline through multi-source remote sensing",
+    "authors": ["Ramon Melser", "Nicholas C. Coops", "Hana Travers-Smith", "Michael A. Wulder", "Chris Derksen", "Sara Knox"],
+    "date": "2026-09-09",
+    "year": 2026,
+    "journal": "Environmental Monitoring and Assessment",
+    "volume": "198",
+    "issue": "10",
+    "first_page": "1054",
+    "last_page": null,
+    "doi": "https://doi.org/10.1007/s10661-026-15881-2"
+  },
+  {
+    "id": "W4408490468",
+    "title": "Capturing constraints on boreal gross primary productivity using the remote sensing-based CAN-TG model.",
+    "authors": ["Ramon Melser", "Nicholas C. Coops", "Michael A. Wulder", "Chris Derksen", "Sara Knox", "Tongli Wang"],
+    "date": "2025-03-16",
+    "year": 2025,
+    "journal": "Ecological Informatics",
+    "volume": "87",
+    "issue": null,
+    "first_page": "103108",
+    "last_page": "103108",
+    "doi": "https://doi.org/10.1016/j.ecoinf.2025.103108"
+  },
+  {
+    "id": "scholar_YsMSGLbcyi4C",
+    "title": "Enhanced assessment of boreal vegetation productivity using integrated satellite-derived datasets and analysis approaches",
+    "authors": "Ramon Melser",
+    "date": null,
+    "year": 2025,
+    "journal": "PhD dissertation, University of British Columbia",
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null,
+    "doi": "https://doi.org/10.14288/1.0449780"
+  },
+  {
+    "id": "W4398231446",
+    "title": "Characterizing satellite-derived freeze/thaw regimes through spatial and temporal clustering for the identification of growing season constraints on vegetation productivity",
+    "authors": ["Ramon Melser", "Nicholas C. Coops", "Chris Derksen"],
+    "date": "2024-05-23",
+    "year": 2024,
+    "journal": "Remote Sensing of Environment",
+    "volume": "309",
+    "issue": null,
+    "first_page": "114210",
+    "last_page": "114210",
+    "doi": "https://doi.org/10.1016/j.rse.2024.114210"
+  },
+  {
+    "id": "W4386846545",
+    "title": "Multi-Source Remote Sensing Based Modeling of Vegetation Productivity in the Boreal: Issues & Opportunities",
+    "authors": ["Ramon Melser", "Nicholas C. Coops", "Michael A. Wulder", "Chris Derksen"],
+    "date": "2023-07-12",
+    "year": 2023,
+    "journal": "Canadian Journal of Remote Sensing",
+    "volume": "49",
+    "issue": "1",
+    "first_page": "2256895",
+    "last_page": null,
+    "doi": "https://doi.org/10.1080/07038992.2023.2256895"
+  }
+]

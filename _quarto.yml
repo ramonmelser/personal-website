@@ -1,0 +1,53 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - "scripts/**"
+    - "images/**"
+    - "files/**"
+    - "data/publications.json"
+
+website:
+  title: "Ramon Melser, PhD"
+
+  navbar:
+    right:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Projects & Research
+      - href: publications.qmd
+        text: Publications
+      - href: resume.qmd
+        text: Resume
+
+  page-footer:
+    left: "© 2026 Ramon Melser"
+    right: "Built with Quarto & Github Pages"
+
+  search: true
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    page-layout: full
+    smooth-scroll: true
+    toc-title: "Contents"
+    toc-location: right
+    toc-depth: 2
+    toc-expand: true
+
+    include-after-body:
+      - text: |
+          <script src="/scripts/publications.js"></script>
+          <script>
+            document.addEventListener("DOMContentLoaded", function () {
+              const header = document.querySelector("#quarto-header");
+              if (header) {
+                const banner = document.createElement("div");
+                banner.className = "site-banner";
+                header.before(banner);
+              }
+            });
+          </script>

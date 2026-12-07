@@ -1,0 +1,51 @@
+---
+title: "Freeze/Thaw Dynamics and Boreal Growing Season Constraints"
+description: "Characterizing spatial and temporal patterns in boreal growing season dynamics using passive microwave satellite observations and their relationship with vegetation productivity."
+image: Figure_5.png
+date: 2024-08-01
+page-layout: article
+toc: false
+---
+
+## Project overview
+
+The seasonal transition between frozen and thawed conditions is an important regulator of ecological processes across Canada's boreal forests. The timing of spring thaw and autumn freeze influences the availability of liquid water, soil nutrient cycling, and the period during which vegetation can actively photosynthesize. Spatial and temporal differences in these transitions can have important implications for growing season length, vegetation productivity, and terrestrial carbon dynamics. Characterizing these seasonal transitions through remote sensing remains challenging across boreal environments. Conventional approaches to monitoring growing season dynamics often rely on optical satellite observations of seasonal changes in vegetation greenness. However, the prevalence of evergreen coniferous forests across the boreal means that seasonal changes in vegetation greenness are not necessarily representative of changes in photosynthetic activity. Passive microwave satellite observations provide a complementary means of characterizing growing season dynamics through their sensitivity to changes in the physical state of water within the landscape.
+
+As part of my doctoral research, I examined the spatial and temporal variability of landscape freeze/thaw dynamics across Canada's boreal forests using passive microwave satellite observations. I was particularly interested in identifying regions with distinct seasonal freeze/thaw characteristics, understanding the environmental factors associated with these differences, and examining their relationship with vegetation productivity. A broader theme of this research was to explore how satellite observations of landscape freeze/thaw state could improve our understanding of the environmental constraints on boreal forest productivity.
+
+## Methodological approach
+
+Using daily freeze/thaw observations from the Soil Moisture Active Passive (SMAP) and Soil Moisture and Ocean Salinity (SMOS) satellite missions, we developed a series of 12 metrics to characterize different aspects of seasonal freeze/thaw dynamics. Rather than relying solely on the timing of spring thaw and autumn freeze to define the growing season, these metrics capture additional characteristics of the seasonal cycle like ephemeral freeze/thaw events. Together, these metrics provide a more comprehensive representation of the environmental conditions under which boreal vegetation grows. We then applied K-means clustering to these metrics to delineate regions across Canada's boreal forests that exhibit similar seasonal freeze/thaw characteristics. This approach allowed us to characterize the spatial variability in growing season dynamics independently of conventional ecological or geographic boundaries. We subsequently examined the geographic distribution of these regions and assessed how their freeze/thaw characteristics corresponded with spatial patterns in gross primary productivity (GPP). By relating distinct freeze/thaw regimes to vegetation productivity, we sought to better understand which aspects of growing season dynamics are important in constraining carbon uptake across boreal environments.
+
+
+
+![Spatial characterization of freeze/thaw regimes across the Canadian boreal.](Figure_5.png){width="100%"}
+
+## Key research characteristics
+
+-   **Satellite missions:** SMAP and SMOS
+-   **Remote sensing sensor:** L-band passive microwave
+-   **Temporal resolution:** Daily observations
+-   **Study period:** 2017–2019
+-   **Derived metrics:** 12 freeze/thaw metrics
+-   **Spatial classification:** K-means clustering
+-   **Geographic focus:** Canadian boreal ecosystems
+
+## Key findings
+
+Our results demonstrated that freeze/thaw metrics derived from both SMAP and SMOS could be used to delineate regions with distinct growing season characteristics across Canada's boreal forests. The geographic distribution of these regions corresponded with spatial patterns in vegetation productivity, highlighting the importance of seasonal freeze/thaw dynamics in regulating boreal carbon uptake. 
+
+Additionally, we identified a positive relationship between growing season duration and annual gross primary productivity (GPP) using observations from both satellite missions. For each additional day of the growing season, annual GPP increased by 5.30 and 5.64 gC m⁻² yr⁻¹ based on SMAP and SMOS observations, respectively. The similarity of these relationships across two independent satellite missions highlights the consistency with which passive microwave observations capture growing season constraints on vegetation productivity. These rates were also comparable to those reported in previous studies using process-based ecosystem models and eddy covariance measurements.
+
+An important outcome of this research was the characterization of regional differences in growing season dynamics independently of established ecological boundaries. While existing Canadian ecological regionalization frameworks delineate landscapes based on a combination of climatic, physiographic, and ecological characteristics, they do not explicitly account for the seasonal dynamics of landscape freeze/thaw state. Our approach provides a complementary means of regionalizing boreal environments based on the seasonal conditions that influence vegetation growth and productivity. More broadly, this research highlights the value of passive microwave remote sensing for understanding the environmental controls on terrestrial carbon dynamics across northern ecosystems. Characterizing these controls is particularly relevant in the context of climate change, as shifts in the timing, duration, and stability of seasonal freeze/thaw cycles may have important implications for future boreal forest productivity and carbon uptake.
+
+
+## Related publications {#related-publications-heading}
+
+::: {#related-publications data-dois="10.1016/j.rse.2024.114210"}
+Loading related publications...
+:::
+
+------------------------------------------------------------------------
+
+[← Back to Projects & Research](../../../research.qmd)
