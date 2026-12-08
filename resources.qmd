@@ -1,0 +1,22 @@
+---
+title: "Resources"
+page-layout: full
+toc: false
+
+listing:
+  - id: resource-list
+    contents: "resources/*/index.qmd"
+    type: grid
+    grid-columns: 3
+    fields: [image, title, description]
+    sort: "date asc"
+    sort-ui: false
+    filter-ui: false
+---
+
+This section contains a collection of accessible, adaptable, and ready-to-use code examples and practical workflows that I have developed while working with geospatial and Earth observation datasets. These resources build on existing software packages and tools that I frequently use in my research.
+
+---
+
+::: {#resource-list}
+:::

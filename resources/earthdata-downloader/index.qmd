@@ -1,0 +1,41 @@
+---
+title: "Earthdata Batch Downloading"
+description: "An adaptable Python workflow for large-scale batch downloading of NASA Earthdata collections using the earthaccess package, with spatially organized data acquisition and support for resuming interrupted downloads."
+image: thumbnail.png
+categories: [Python, Remote Sensing, Data Acquisition]
+date: 2026-12-08
+toc: true
+---
+
+## Overview
+
+Remote sensing analyses across large geographic regions often require the acquisition of hundreds or thousands of individual satellite scenes, particularly when working with high spatial resolution imagery or multi-year time series. For much of my research, study areas span entire ecozones, provinces, countries, or the Canadian boreal region. Manually searching for and downloading data across these spatial and temporal scales is rarely practical, making automated batch downloading an essential component of the data acquisition process.
+
+The earthaccess Python package provides a convenient interface for programmatically searching, accessing, and downloading Earth observation datasets available through NASA Earthdata. Here, I share an example implementation of this package that I frequently use in my own research. The workflow facilitates spatially organized batch downloading using user-defined geographic boundaries or tiling grids and can readily be adapted to different data collections, study areas, and temporal windows.
+
+An important consideration when downloading large volumes of satellite data is the ability to handle interruptions. Downloads may be interrupted by server timeouts, network connectivity issues, local computer restarts, or other unexpected events, particularly when acquisition takes place over several hours or days. The workflow is designed to accommodate these interruptions, allowing users to restart the script and resume data acquisition without unnecessarily downloading previously acquired data.
+
+
+## Workflow
+
+The workflow is provided as a Python-based Jupyter notebook and is structured around the following steps:
+
+- Authentication using NASA Earthdata credentials.
+- Specification of data collections and temporal search parameters.
+- Definition of spatial search areas using an input shapefile.
+- Batch searching and downloading of available data granules.
+
+The spatially structured approach is particularly useful when working with tiled satellite data products or when dividing large study areas into smaller processing units.
+
+## Code and Implementation
+
+The complete example notebook, environment setup instructions, and a sample tiling shapefile are available through the GitHub repository linked below.
+
+[{{< fa brands github >}} View the GitHub repository](https://github.com/IRSS-UBC/earthdata_downloader){.btn .btn-outline-primary}
+
+## Additional Resources
+
+- [earthaccess package documentation](https://earthaccess.readthedocs.io/)
+- [NASA Earthdata](https://www.earthdata.nasa.gov/)
+- [Earthdata Login](https://urs.earthdata.nasa.gov/)
+- [NASA LP DAAC Data Access Tools](https://www.earthdata.nasa.gov/centers/lp-daac/data-access-tools)

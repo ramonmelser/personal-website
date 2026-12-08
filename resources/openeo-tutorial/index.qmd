@@ -1,0 +1,48 @@
+---
+title: "OpenEO Batch Downloading"
+description: "An adaptable Python workflow for outsourcing satellite data processing to remote servers using openEO, reducing local computational and storage requirements through automated batch processing and selective downloading of processed outputs."
+image: thumbnail.png
+categories: [Python, Remote Sensing, Data Processing, Data Acquisition]
+date: 2026-12-08
+toc: true
+---
+
+## Overview
+
+Remote sensing analyses across large geographic regions often require the acquisition and processing of substantial volumes of satellite imagery. Conventional workflows typically involve downloading individual satellite scenes to a local machine before performing operations such as cloud masking, spectral index calculations, temporal compositing, and spatial resampling. When working across entire ecozones, provinces, countries, or the Canadian boreal region, these workflows can place considerable demands on local storage, memory, and computational resources.
+
+The openEO framework offers an alternative approach by allowing users to define processing workflows locally and submit them for execution on remote servers. Rather than downloading large volumes of raw satellite imagery and processing them locally, users can outsource these computational tasks and download only the desired outputs. This can substantially reduce local storage requirements, data transfer volumes, and computational demands, making large-scale remote sensing analyses more accessible to researchers and students with limited computing infrastructure.
+
+Here, I share an example implementation of the openEO Python client using the Copernicus Data Space Ecosystem (CDSE). The tutorial demonstrates how to generate cloud-masked Sentinel-2 true-colour composites across southern British Columbia. The workflow is readily adaptable to different satellite data collections, geographic regions, temporal windows, spatial resolutions, and processing requirements.
+
+When working across large geographic regions, individual processing requests may exceed server-side computational limits. The workflow addresses this by subdividing the study area into smaller spatial tiles, submitting individual batch processing jobs, and downloading the resulting outputs. Processing progress is tracked throughout the workflow, allowing users to resume interrupted sessions following server-side failures, network disruptions, or local computer interruptions without unnecessarily repeating previously completed tasks.
+
+I am not involved in the development or maintenance of openEO or its associated software packages. Instead, I share this workflow as a practical example of how these existing tools can be implemented to address common computational and data acquisition challenges in remote sensing research. My aim is to provide an accessible, adaptable, and ready-to-use starting point that others can modify to suit their own research needs.
+
+## Workflow
+
+The workflow is provided as a Python-based Jupyter notebook and is structured around the following steps:
+
+- Authentication and connection to the Copernicus Data Space Ecosystem using openEO.
+- Exploration and selection of available satellite data collections.
+- Specification of spatial, temporal, and processing parameters.
+- Server-side quality masking, temporal compositing, and spatial resampling.
+- Subdivision of large study areas into manageable processing tiles.
+- Automated submission, monitoring, and downloading of batch processing jobs.
+- Tracking of processing progress to facilitate the resumption of interrupted workflows.
+- Integration of downloaded tiles into a single raster mosaic.
+
+The spatially tiled approach is particularly useful when processing high-resolution satellite imagery across large geographic regions, where individual processing requests may otherwise exceed server-side computational limits.
+
+## Code and Implementation
+
+The complete example notebook is available through the GitHub repository linked below. The notebook includes detailed annotations and configurable processing parameters to facilitate adaptation to other remote sensing applications.
+
+[{{< fa brands github >}} View the GitHub repository](https://github.com/IRSS-UBC/openEO_Tutorial){.btn .btn-outline-primary}
+
+## Additional Resources
+
+- [openEO](https://openeo.org/)
+- [openEO Python Client Documentation](https://open-eo.github.io/openeo-python-client/)
+- [Copernicus Data Space Ecosystem](https://dataspace.copernicus.eu/)
+- [Copernicus Data Space Ecosystem – openEO Documentation](https://documentation.dataspace.copernicus.eu/APIs/openEO/openEO.html)
