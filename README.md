@@ -2,7 +2,7 @@
 
 This repository contains the source code for an academic website developed using Quarto in Positron, with custom HTML, CSS, and JavaScript components. Want to make a website yourself - check out the bullets below for a concise overview of the main tools I used. 
 
-Live website: ramonmelser.com
+**Live website:** [ramonmelser.com](https://ramonmelser.com)
 
 # Tools and Technologies
 
