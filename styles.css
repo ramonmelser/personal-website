@@ -673,3 +673,7 @@ hr {
 body {
   padding-top: 0 !important;
 }
+
+.home-reveal[data-scroll-banner] {
+  --panel-height: clamp(400px, 15vw, 1000px);
+}

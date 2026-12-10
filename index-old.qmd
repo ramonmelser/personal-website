@@ -1,0 +1,58 @@
+---
+title: ""
+page-layout: full
+toc: false
+---
+
+:::::::::::: homepage
+::::::::: profile-layout
+:::: profile-sidebar
+![](images/Ramon-01703-2.jpg){.profile-photo}
+
+::: social-links
+[{{< fa envelope >}}](mailto:melserramon@gmail.com)
+
+[{{< fa brands linkedin >}}](https://www.linkedin.com/in/ramon-melser-666932129/)
+
+[{{< fa brands bluesky >}}](https://bsky.app/profile/ramonmelser.bsky.social)
+
+[{{< fa brands github >}}](https://github.com/ramonmelser)
+:::
+::::
+
+:::::: profile-content
+# Ramon Melser, PhD
+
+::: profile-position
+Postdoctoral Research Fellow
+:::
+
+::: profile-affiliation
+University of British Columbia
+:::
+
+------------------------------------------------------------------------
+
+I am a researcher with a broad interest in forest ecosystem functioning and responses to environmental changes and disturbances. Particularly, I am interested in how remote sensing can help us better understand ecological processes and outcomes across large (and often inaccessible) landscapes. My research spans terrestrial carbon dynamics, wildfire disturbance and recovery, and remote sensing solutions for integrated biodiversity monitoring. Much of my work focuses on Canada's boreal forests, including its' transition into northern tundra environments. 
+
+My background is in geography, geomatics, and forestry. I enjoy working at the intersection of these disciplines, combining earth observation, ecological modelling, spatial analysis, and programming to tackle questions in environmental monitoring and assessment. Outside of my research, I am interested in teaching and developing geospatial education materials. I particularly enjoy helping students develop practical skills in remote sensing, GIS, and programming, and encouraging them to explore how these tools can be applied to environmental questions of their own interest. My current academic home is the Integrated Remote Sensing Studio (IRSS) at the University of British Columbia, where I am a Postdoctoral Research Fellow.
+
+
+::: profile-buttons
+[Explore my research](research.qmd){.btn .btn-outline-primary}
+
+[View publications](publications.qmd){.btn .btn-outline-primary}
+:::
+::::::
+:::::::::
+
+::: {.homepage-updates}
+
+<h2 class="latest-publication-title">Latest Publication</h2>
+
+::: {#latest-publication}
+Loading latest publication...
+:::
+
+:::
+::::
