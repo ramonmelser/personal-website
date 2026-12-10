@@ -15,9 +15,10 @@ toc: false
     --panel-height: clamp(400px, 15vw, 1000px);
     --opening-height: max(100vh, var(--panel-height));
     --opening-height: max(100svh, var(--panel-height));
+    --scroll-length: 2.5;
 
     width: 100%;
-    height: calc(var(--opening-height) * 2.5);
+    height: calc(var(--opening-height) * var(--scroll-length));
     margin: 0;
     background: var(--paper);
     color: var(--forest);
@@ -30,7 +31,7 @@ toc: false
     --orbit-angle: 0deg;
     --orbit-opacity: 0;
     --title-opacity: 1;
-    --hint-opacity: 1;
+    --button-opacity: 1;
 
     position: sticky;
     top: 0;
@@ -97,15 +98,26 @@ toc: false
     transform: translate(-50%, -50%) rotate(calc(-1 * var(--orbit-angle)));
   }
 
-  .home-reveal__hint {
+  .home-reveal__button {
     position: absolute;
+    z-index: 2;
     bottom: 5%;
     margin: 0;
+    padding: .45rem 1rem;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    background: var(--paper);
+    color: var(--forest);
+    font: inherit;
     font-size: .85rem;
-    opacity: var(--hint-opacity);
-    pointer-events: none;
+    opacity: var(--button-opacity);
+    cursor: pointer;
   }
-  
+
+  .home-reveal__button:focus-visible {
+    outline: 2px solid var(--forest);
+    outline-offset: 4px;
+  }
 
   @media (prefers-reduced-motion: reduce) {
     .home-reveal {
@@ -130,7 +142,7 @@ toc: false
     }
 
     .home-reveal__ring,
-    .home-reveal__hint {
+    .home-reveal__button {
       display: none;
     }
   }
@@ -148,7 +160,9 @@ toc: false
       <img src="images/noun_Satellite.png" alt="">
     </div>
 
-    <p class="home-reveal__hint" aria-hidden="true">Scroll to reveal ↓</p>
+    <button type="button" class="home-reveal__button" data-reveal-button>
+      Reveal ↓
+    </button>
   </div>
 </section>
 
@@ -156,21 +170,31 @@ toc: false
   (() => {
     const track = document.querySelector("[data-scroll-banner]");
     const panel = track.querySelector(".home-reveal__panel");
+    const revealButton = track.querySelector("[data-reveal-button]");
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const clamp = value => Math.max(0, Math.min(1, value));
     const revealKey = "ramon-home-reveal-complete";
+    const clamp = value => Math.max(0, Math.min(1, value));
     let frame = null;
+
+    function getRevealEnd() {
+      const bounds = track.getBoundingClientRect();
+      const finalHeight = parseFloat(getComputedStyle(panel).minHeight);
+
+      return Math.ceil(bounds.top + window.scrollY + bounds.height - finalHeight);
+    }
 
     function updateBanner() {
       frame = null;
       if (motion.matches) return;
 
       const { width, height: trackHeight, top } = track.getBoundingClientRect();
-      const style = getComputedStyle(panel);
-      const finalHeight = parseFloat(style.minHeight);
-      const openingHeight = trackHeight / 2.5;
-      const scroll = Math.max(0, -top);
+      const trackStyle = getComputedStyle(track);
+      const panelStyle = getComputedStyle(panel);
 
+      const finalHeight = parseFloat(panelStyle.minHeight);
+      const scrollLength = parseFloat(trackStyle.getPropertyValue("--scroll-length"));
+      const openingHeight = trackHeight / scrollLength;
+      const scroll = Math.max(0, -top);
       const revealEnd = trackHeight - finalHeight;
       const orbitEnd = Math.min(
         trackHeight - openingHeight,
@@ -181,9 +205,10 @@ toc: false
       const fillProgress = clamp((scroll - orbitEnd) / (revealEnd - orbitEnd));
       const progress = clamp(scroll / revealEnd);
 
-      if (progress >= 1) {
+      // Allow for the browser rounding scroll positions to whole pixels.
+      if (scroll >= revealEnd - 1 && sessionStorage.getItem(revealKey) !== "1") {
         sessionStorage.setItem(revealKey, "1");
-        }
+      }
 
       // Once the navbar enters view, keep the panel flush with it.
       const height = Math.max(
@@ -192,8 +217,8 @@ toc: false
       );
       panel.style.setProperty("--visible-height", `${height}px`);
 
-      const ringGap = parseFloat(style.getPropertyValue("--ring-gap"));
-      const iconSize = parseFloat(style.getPropertyValue("--icon-size"));
+      const ringGap = parseFloat(panelStyle.getPropertyValue("--ring-gap"));
+      const iconSize = parseFloat(panelStyle.getPropertyValue("--icon-size"));
       const orbitRadius = Math.max(
         0,
         Math.min(width, openingHeight) / 2 - ringGap - iconSize / 2 - 12
@@ -207,25 +232,45 @@ toc: false
       panel.style.setProperty("--orbit-angle", `${360 * orbitProgress}deg`);
       panel.style.setProperty("--orbit-opacity", orbitOpacity);
       panel.style.setProperty("--title-opacity", 1 - clamp((progress - 0.25) / 0.5));
-      panel.style.setProperty("--hint-opacity", 1 - clamp(progress / 0.15));
+      panel.style.setProperty("--button-opacity", 1 - clamp(progress / 0.15));
+      revealButton.hidden = progress >= 0.15;
     }
-
-    window.addEventListener("pageshow", () => {
-  if (motion.matches || sessionStorage.getItem(revealKey) !== "1") return;
-
-  requestAnimationFrame(() => {
-    const bounds = track.getBoundingClientRect();
-    const finalHeight = parseFloat(getComputedStyle(panel).minHeight);
-    const revealEnd = bounds.top + window.scrollY + bounds.height - finalHeight;
-
-    window.scrollTo({ top: Math.ceil(revealEnd), behavior: "instant" });
-    scheduleUpdate();
-  });
-});
 
     function scheduleUpdate() {
       if (frame === null) frame = requestAnimationFrame(updateBanner);
     }
+
+    revealButton.addEventListener("click", () => {
+  if (motion.matches) return;
+
+  const duration = 4500; // milliseconds
+  const startY = window.scrollY;
+  const distance = getRevealEnd() - startY;
+  const startTime = performance.now();
+
+  function playReveal(now) {
+    const progress = Math.min(1, (now - startTime) / duration);
+    const eased = progress * progress * (3 - 2 * progress);
+
+    window.scrollTo({
+      top: startY + distance * eased,
+      behavior: "instant"
+    });
+
+    if (progress < 1) requestAnimationFrame(playReveal);
+  }
+
+  requestAnimationFrame(playReveal);
+});
+
+    window.addEventListener("pageshow", () => {
+      if (motion.matches || sessionStorage.getItem(revealKey) !== "1") return;
+
+      requestAnimationFrame(() => {
+        window.scrollTo({ top: getRevealEnd(), behavior: "instant" });
+        scheduleUpdate();
+      });
+    });
 
     window.addEventListener("scroll", scheduleUpdate, { passive: true });
     window.addEventListener("resize", scheduleUpdate);
@@ -266,7 +311,7 @@ University of British Columbia
 
 ------------------------------------------------------------------------
 
-Hi there, and welcome to my personal website. I am a researcher with a broad interest in forest ecosystem functioning and responses to environmental changes and disturbances. Particularly, I am interested in how remote sensing can help us better understand ecological processes and outcomes across large (and often inaccessible) landscapes. My research spans terrestrial carbon dynamics, wildfire disturbance and recovery, and remote sensing solutions for integrated biodiversity monitoring. Much of my work focuses on Canada's boreal forests, including its' transition into northern tundra environments.
+I am a researcher with a broad interest in forest ecosystem functioning and responses to environmental changes and disturbances. Particularly, I am interested in how remote sensing can help us better understand ecological processes and outcomes across large (and often inaccessible) landscapes. My research spans terrestrial carbon dynamics, wildfire disturbance and recovery, and remote sensing solutions for integrated biodiversity monitoring. Much of my work focuses on Canada's boreal forests, including its' transition into northern tundra environments.
 
 My background is in geography, geomatics, and forestry. I enjoy working at the intersection of these disciplines, combining earth observation, ecological modelling, spatial analysis, and programming to tackle questions in environmental monitoring and assessment. Outside of my research, I am interested in teaching and developing geospatial education materials. I particularly enjoy helping students develop practical skills in remote sensing, GIS, and programming, and encouraging them to explore how these tools can be applied to environmental questions of their own interest. My current academic home is the Integrated Remote Sensing Studio (IRSS) at the University of British Columbia, where I am a Postdoctoral Research Fellow.
 
